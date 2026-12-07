@@ -231,5 +231,17 @@
     "favorite_food": "いちご、チョコ",
     "one_liner": "会いに来てくれたらうれしいです♡私とあなたで作るメイドライフ♡",
     "image": "img/madoka.JPEG"
+  },
+  {
+    "id": "maid-024",
+    "name": "あこ",
+    "birthday": "?/?",
+    "generation": "八代目",
+    "likes": [
+      "シナモンロール"
+    ],
+    "favorite_food": "海老",
+    "one_liner": "よろしくお願いします！",
+    "image": "img/ako.PNG"
   }
 ]
