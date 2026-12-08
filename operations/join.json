@@ -1,14 +1,14 @@
 {
   "type": "join",
   "maid": {
-    "name": "あこ",
-    "birthday": "?/?",
+    "name": "すぅ",
+    "birthday": "2/22",
     "generation": "八代目",
     "likes": [
-      "シナモンロール"
+      "ねこ"
     ],
-    "favorite_food": "海老",
-    "one_liner": "よろしくお願いします！",
-    "image": "img/ako.PNG"
+    "favorite_food": "チョコ",
+    "one_liner": "いろんなお話聞かせてください♡",
+    "image": "img/suu.JPEG"
   }
 }

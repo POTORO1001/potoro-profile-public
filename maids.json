@@ -243,5 +243,17 @@
     "favorite_food": "海老",
     "one_liner": "よろしくお願いします！",
     "image": "img/ako.PNG"
+  },
+  {
+    "id": "maid-025",
+    "name": "すぅ",
+    "birthday": "2/22",
+    "generation": "八代目",
+    "likes": [
+      "ねこ"
+    ],
+    "favorite_food": "チョコ",
+    "one_liner": "いろんなお話聞かせてください♡",
+    "image": "img/suu.JPEG"
   }
 ]
